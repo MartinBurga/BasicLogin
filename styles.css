@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgba(255, 255, 255, 0.425);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100vw;
+}
+
+.p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 300px;
+    font-size: 15px;
+}
+
+.forgot_password{
+    text-align: right;
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.microcontainer{
+    display: flex;
+    background-color: royalblue;
+    min-height: 100vh;
+    width: 50vw;
+    font-size: 50px;
+    color: #fff;
+    align-items: center;
+    justify-content: center;
+}
+.formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 300px;
+    padding: 20px;
+}
+
+.microcontainerLogin{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 50vw;
+    align-items: center;
+    justify-content: center;
+}
+
+.form__title{
+    font-weight: bold;
+}
+
+.formulario__group{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 1rem;
+}
+
+.formulario__input{
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 100%;
+    font-size: 1rem;
+    padding: 10px;
+    
+}
+.form__tittle__Parent{
+    color: rgb(46, 30, 145);
+    width: 300px;
+    
+}
+
+.submit{
+    background-color: royalblue;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    width: 50%;
+    text-align: center;
+    font-size: 1rem;
+    
+}
+.input-container{
+    position: relative;
+    width: 100%;
+}
+
+.input-icon{
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+}
+
+.formulario__input{
+    padding-left: 40px; 
+}
+
+@media (max-width: 600px) {
+    .microcontainerLogin {
+        width: 100vw;
+    }
+    .microcontainer {
+        display: none;
+    }
+}
+
+@media (max-width: 1000px) {
+    .container {
+        flex-direction: row;
+    }
+}
